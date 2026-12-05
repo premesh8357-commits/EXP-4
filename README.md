@@ -1,6 +1,6 @@
 # EXPERIMENT NO. 4 – HALF WAVE AND FULL WAVE BRIDGE RECTIFIERS
 
-| **Name:** |SANJAY VIBUSHAN| **Reg. No.:** |26013766 |
+| **Name:** |SANJAY VIBUSHAN PR| **Reg. No.:** |26013766 |
 |---|---|---|---|
 | **Date:** |05/12/2026 | **Batch / Section:** |1 |
 
